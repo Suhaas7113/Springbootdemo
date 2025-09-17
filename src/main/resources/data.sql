@@ -1,0 +1,10 @@
+INSERT INTO employee (name, department, age) VALUES ('Alice Johnson', 'HR', 28);
+INSERT INTO employee (name, department, age) VALUES ('Bob Smith', 'IT', 35);
+INSERT INTO employee (name, department, age) VALUES ('Charlie Brown', 'Finance', 42);
+INSERT INTO employee (name, department, age) VALUES ('Diana Prince', 'Marketing', 30);
+INSERT INTO employee (name, department, age) VALUES ('Ethan Hunt', 'Operations', 38);
+INSERT INTO employee (name, department, age) VALUES ('Fiona Gallagher', 'IT', 27);
+INSERT INTO employee (name, department, age) VALUES ('George Martin', 'Finance', 45);
+INSERT INTO employee (name, department, age) VALUES ('Hannah Baker', 'HR', 31);
+INSERT INTO employee (name, department, age) VALUES ('Ian Malcolm', 'Operations', 40);
+INSERT INTO employee (name, department, age) VALUES ('Julia Roberts', 'Marketing', 33);
